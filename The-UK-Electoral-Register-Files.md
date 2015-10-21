@@ -12,8 +12,8 @@ The LAD subdivides into Wards (which elect Councillors for local representation)
 
 There are three software companies providing systems to these LADs. Google the words electoral registration software UK and you'll find
 
-[[Halarose EROS]]
-[[Xpress Software]]
+[[Halarose EROS]]  
+[[Xpress Software]]  
 [[Idox Elections]]
 
 All three packages have export options. None employ a common export format.
