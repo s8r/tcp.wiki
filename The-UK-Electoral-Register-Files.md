@@ -22,7 +22,7 @@ All will export a snapshot of the LAD's electoral register, or a fraction of it 
 
 All will also export monthly updates to any of those fractions, for anything up to 12 months beyond the snapshot.
 
-A monthly update has instructions to Create all new electors, to Amend existing electors, and to Delete an elector, as at a given month. There's a gotcha in that if a forward-dated instruction is given, several monbthly update files may carry the one forward-dated command until it reaches the actioning month but it must only be actioned once.
+A monthly update has instructions to Create all new electors, to Amend existing electors, and to Delete an elector, as at a given month. There's a gotcha in that if a forward-dated instruction is given, several monthly update files may carry the one forward-dated command until it reaches the actioning month but it must only be actioned once.
 
 If you apply all the update files to an out-of-date snapshot then you end up with an identical file to the current snapshot.
 
