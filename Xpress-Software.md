@@ -1,0 +1,1 @@
+One header row for each snapshot file. The bad news is that the LAD can definitely choose which columns to output, and their order. And how to delimit them. The variations number in dozens.
