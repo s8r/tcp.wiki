@@ -4,4 +4,4 @@ Fields are delimited by either a comma or a tab. I don't think a field can conta
 
 Text fields may be proper case or uppercase.
 
-An elector identifier is unique for that LAD. It has the PDC, a slash, the elector number, and if there is a numeric elector suffix higher than 0 then another slash and the elector suffix. Be aware that the PDC is any text and can contain spaces, trailing spaces, hyphens, embedded slashes and alphanumerics.
+An elector identifier is unique for that LAD. It has the PDC, a hyphen, the elector number, and if there is a numeric elector suffix higher than 0 then a slash and the elector suffix. Be aware that the PDC is any text and can contain spaces, trailing spaces, hyphens, embedded slashes and alphanumerics.
